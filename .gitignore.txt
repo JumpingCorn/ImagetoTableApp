@@ -1,0 +1,24 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# VS Code settings
+.vscode/
+
+# Streamlit config/cache
+.streamlit/secrets.toml  # keep secrets out of Git
+.streamlit/__pycache__/   # Streamlit may cache stuff
+.streamlit/config.toml
+
+# OS files
+.DS_Store
+Thumbs.db
